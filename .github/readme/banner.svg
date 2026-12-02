@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f0d"/>
+      <stop offset="1" stop-color="#10241a"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00c805" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00c805" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+
+  <!-- gráfico decorativo -->
+  <path d="M720 300 L760 275 L750 285 L800 230 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70 L1210 360 L720 360 Z" fill="url(#area)"/>
+  <path d="M720 300 L760 275 L750 285 L800 230 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70" fill="none" stroke="#00c805" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1210" cy="70" r="9" fill="#00c805"/>
+  <circle cx="1210" cy="70" r="20" fill="#00c805" fill-opacity="0.2"/>
+
+  <!-- logo -->
+  <rect x="80" y="78" width="72" height="72" rx="18" fill="#00c805"/>
+  <path d="M98 128 L114 112 L124 122 L138 104" fill="none" stroke="#0b0f0d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M128 102 H140 V114" fill="none" stroke="#0b0f0d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="80" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="1">Easy Finance</text>
+  <text x="82" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#a7c4b2">Seus ativos da B3, dos EUA e cripto em um só app,</text>
+  <text x="82" y="298" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#a7c4b2">com um consultor de IA que entende a sua carteira.</text>
+
+  <!-- chips -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+    <rect x="180" y="96" width="96" height="34" rx="17" fill="#00c805" fill-opacity="0.15" stroke="#00c805"/>
+    <text x="228" y="119" text-anchor="middle" fill="#7dff83">Flutter</text>
+    <rect x="288" y="96" width="104" height="34" rx="17" fill="#00c805" fill-opacity="0.15" stroke="#00c805"/>
+    <text x="340" y="119" text-anchor="middle" fill="#7dff83">FastAPI</text>
+    <rect x="404" y="96" width="128" height="34" rx="17" fill="#00c805" fill-opacity="0.15" stroke="#00c805"/>
+    <text x="468" y="119" text-anchor="middle" fill="#7dff83">Agente de IA</text>
+  </g>
+</svg>

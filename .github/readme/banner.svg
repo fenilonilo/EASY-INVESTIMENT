@@ -17,8 +17,8 @@
   <rect width="1280" height="360" rx="24" fill="url(#grid)"/>
 
   <!-- gráfico decorativo -->
-  <path d="M720 300 L760 275 L750 285 L800 230 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70 L1210 360 L720 360 Z" fill="url(#area)"/>
-  <path d="M720 300 L760 275 L750 285 L800 230 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70" fill="none" stroke="#00c805" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M720 300 L755 278 L780 288 L810 232 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70 L1210 360 L720 360 Z" fill="url(#area)"/>
+  <path d="M720 300 L755 278 L780 288 L810 232 L850 245 L900 190 L950 210 L1000 150 L1050 170 L1100 110 L1150 125 L1210 70" fill="none" stroke="#00c805" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="1210" cy="70" r="9" fill="#00c805"/>
   <circle cx="1210" cy="70" r="20" fill="#00c805" fill-opacity="0.2"/>
 

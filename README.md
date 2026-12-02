@@ -39,7 +39,7 @@ O **Easy Finance** junta tudo isso num app só:
 
 ## ✨ Destaques
 
-| | |
+| Recurso | O que faz |
 |---|---|
 | 📈 **Mercado em tempo real** | Cotação, tendência (alta/baixa/estável) e moeda de cada ativo |
 | 📊 **Gráficos** | Histórico por ativo com filtro de período que vale para todos (1D, 1S, 1M, 1A, MAX) |
@@ -71,22 +71,22 @@ O **Easy Finance** junta tudo isso num app só:
 
 ```mermaid
 flowchart LR
-    APP["📱 App Flutter<br/>MVVM + Riverpod"]
-    API["⚡ API FastAPI<br/>routers → services → infra"]
-    PG[("🐘 PostgreSQL<br/>easy_finace<br/>usuários e watchlist")]
-    VEC[("🧠 PostgreSQL + pgvector<br/>agno_ai<br/>conversas e RAG")]
-    RD[("🟥 Redis<br/>cache + circuit breaker")]
-    YF["📈 Yahoo Finance"]
-    GM["✨ Gemini"]
-    GQ["⚙️ Groq"]
+    APP["📱 App Flutter<br/>MVVM + Riverpod"] -- "REST + SSE<br/>Bearer JWT" --> API["⚡ API FastAPI<br/>routers → services → infra"]
 
-    APP -- "REST + SSE<br/>Bearer JWT" --> API
-    API --> PG
-    API --> VEC
-    API --> RD
+    subgraph DADOS["Dados"]
+        PG[("🐘 PostgreSQL<br/>usuários e watchlist")]
+        VEC[("🧠 pgvector<br/>conversas e RAG")]
+        RD[("🟥 Redis<br/>cache")]
+    end
+
+    subgraph EXT["Serviços externos"]
+        YF["📈 Yahoo Finance"]
+        GM["✨ Gemini"] -. fallback .-> GQ["⚙️ Groq"]
+    end
+
+    API --> DADOS
     API --> YF
     API --> GM
-    API -. fallback .-> GQ
 ```
 
 - O **app** segue MVVM: Views → ViewModels (Riverpod) → Repositórios → Dio. O token fica no `flutter_secure_storage`.

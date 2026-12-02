@@ -70,16 +70,18 @@ O **Easy Finance** junta tudo isso num app só:
 ## 🏗 Arquitetura
 
 ```mermaid
-flowchart LR
+flowchart TB
     APP["📱 App Flutter<br/>MVVM + Riverpod"] -- "REST + SSE<br/>Bearer JWT" --> API["⚡ API FastAPI<br/>routers → services → infra"]
 
     subgraph DADOS["Dados"]
+        direction LR
         PG[("🐘 PostgreSQL<br/>usuários e watchlist")]
         VEC[("🧠 pgvector<br/>conversas e RAG")]
         RD[("🟥 Redis<br/>cache")]
     end
 
     subgraph EXT["Serviços externos"]
+        direction LR
         YF["📈 Yahoo Finance"]
         GM["✨ Gemini"] -. fallback .-> GQ["⚙️ Groq"]
     end
